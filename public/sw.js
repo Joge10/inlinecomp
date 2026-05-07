@@ -2,7 +2,7 @@
 // Strategie: network-first met offline fallback.
 // API-calls altijd via netwerk (verse data), statische shell gecacht.
 
-const CACHE_NAME = 'inlinecomp-v1';
+const CACHE_NAME = 'inlinecomp-v2';
 const SHELL_URLS = [
     './index.php',
     '../favicon.svg'
