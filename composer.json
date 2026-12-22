@@ -4,7 +4,7 @@
     "type": "project",
     "require": {
         "minishlink/web-push": "^11.0",
-        "guzzlehttp/guzzle": "^7.0"
+        "guzzlehttp/guzzle": "^8.8"
     },
     "config": {
         "allow-plugins": {
